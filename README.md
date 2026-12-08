@@ -4,7 +4,7 @@ This repository provides the implementation of **Quantum-Inspired Probabilistic 
 
 > **Investigating Quantum-Inspired Probabilistic
 Sampling in Symbiotic Organisms Search**  
-> **Authors:** Giovanni Acampora, Saverio De Vito, Elena Esposito, Daniele Lizzio Bosco, Andrea Senese, Giuseppe Serra, and Autilia Vitiello.  
+> **Authors:** Andrea Senese, Daniele Lizzio Bosco, Giovanni Acampora, Saverio De Vito, Elena Esposito, Giuseppe Serra, and Autilia Vitiello.  
 > **Status:** Manuscript under preparation.
 
 ## Overview
