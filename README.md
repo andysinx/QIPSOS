@@ -2,7 +2,8 @@
 
 This repository provides the implementation of **Quantum-Inspired Probabilistic Symbiotic Organisms Search (QIP-SOS)**, a fully classical, quantum-inspired extension of the **Symbiotic Organisms Search (SOS)** metaheuristic, developed in the research paper:
 
-> **Enhancing Symbiotic Organisms Search through Quantum-Inspired Probabilistic Sampling**  
+> **Investigating Quantum-Inspired Probabilistic
+Sampling in Symbiotic Organisms Search**  
 > **Authors:** Giovanni Acampora, Saverio De Vito, Elena Esposito, Daniele Lizzio Bosco, Andrea Senese, Giuseppe Serra, and Autilia Vitiello.  
 > **Status:** Manuscript under preparation.
 
